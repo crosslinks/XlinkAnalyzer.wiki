@@ -24,4 +24,4 @@ It will run the test (open Xla window in this case) and open a web page with the
 
 # Adding new tests
 
- * '''Test files must follow pyt_*.py convention'''
+ * Test files must follow pyt_*.py convention
