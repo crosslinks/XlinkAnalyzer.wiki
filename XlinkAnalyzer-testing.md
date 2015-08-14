@@ -6,7 +6,9 @@
  1. Add Chimera Test Suite to locations:
   1. Menu Favorites -> Preferences ... -> Category Tools
   1. Click Add...
-  1. Navigate to the chimera SVN directory, e.g. `/Users/kosinski/devel/chimera/test`
+  1. Navigate to the chimera SVN directory, e.g. 
+
+  `/Users/kosinski/devel/chimera/test`
   1. Click Open to add it
 
 # Running tests
