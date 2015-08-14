@@ -11,13 +11,14 @@
 
 # Running tests
 
-
 `cd /Users/kosinski/devel/XlinkAnalyzer/pytests/`
 `chimera --pypath ~/devel/XlinkAnalyzer --pypath ~/devel/pyxlinks/ run.py pyt_TestNewFormatRvb12.py`
+
 It will run the test (open Xla window in this case) and open a web page with the test output.
 
  # Print statements when testing
  By default, they show in the output webpage. To print to shell, do:
+
 `print>>__stdout__, "my print stuff"`
 
 
