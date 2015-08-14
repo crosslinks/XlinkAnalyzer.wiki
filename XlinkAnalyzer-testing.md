@@ -16,7 +16,7 @@
 
 It will run the test (open Xla window in this case) and open a web page with the test output.
 
- # Print statements when testing
+# Print statements when testing
  By default, they show in the output webpage. To print to shell, do:
 
 `print>>__stdout__, "my print stuff"`
