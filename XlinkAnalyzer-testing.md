@@ -1,5 +1,6 @@
 # Setup
  1. Download chimera dev:
+
 `svn checkout http://svn.cgl.ucsf.edu/svn/chimera/trunk chimera`
 
  1. Add Chimera Test Suite to locations:
