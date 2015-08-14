@@ -1,0 +1,25 @@
+== Setup ==
+ 1. Download chimera dev: {{{
+svn checkout http://svn.cgl.ucsf.edu/svn/chimera/trunk chimera
+}}}
+ 1. Add Chimera Test Suite to locations:
+  1. Menu Favorites -> Preferences ... -> Category Tools
+  1. Click Add...
+  1. Navigate to the chimera SVN directory, e.g. {{{/Users/kosinski/devel/chimera/test}}}
+  1. Click Open to add it
+
+== Running tests ==
+
+{{{
+cd /Users/kosinski/devel/XlinkAnalyzer/pytests/
+chimera --pypath ~/devel/XlinkAnalyzer --pypath ~/devel/pyxlinks/ run.py pyt_TestNewFormatRvb12.py
+}}} It will run the test (open Xla window in this case) and open a web page with the test output.
+
+== Print statements when testing ==
+ By default, they show in the output webpage. To print to shell, do: {{{
+print>>__stdout__, "my print stuff"}}}
+
+
+== Adding new tests ==
+
+ * '''Test files must follow pyt_*.py convention'''
