@@ -3,6 +3,8 @@
 
   `svn checkout http://svn.cgl.ucsf.edu/svn/chimera/trunk chimera`
 
+  You need it in addition to your standard Chimera installation to have some updated test modules.
+
  1. Add Chimera Test Suite to locations:
   1. Menu Favorites -> Preferences ... -> Category Tools
   1. Click Add...
