@@ -23,6 +23,29 @@ chimera --pypath ~/devel/XlinkAnalyzer --pypath ~/devel/pyxlinks/ run.py pyt_Tes
 
 It will run the test (open Xla window in this case) and open a web page with the test output.
 
+#Must do tests:
+```
+pyt_TestPolI.py
+pyt_TestTutorialRvb12.py
+pyt_TestLoadTwicePolI.py
+```
+#Other tests:
+```
+pyt_TestRvb12_xla_format_no_score.py
+pyt_TestRvb12_xla_format.py
+pyt_TestRvb12.py
+pyt_TestOldFormatRvb12.py
+pyt_TestvPol.py
+pyt_TestPolI_missing_files.py
+
+```
+#Useful for manual debugging:
+```
+pyt_TestLoadPolI.py (just opens the Pol I case)
+pyt_TestRvb12.py
+```
+
+
 # Print statements when testing
  By default, they show in the output webpage. To print to shell, do:
 
